@@ -1,23 +1,19 @@
-# Discord — Concept
+# Discord Next — V3
 
-Une refonte indépendante de l'interface Discord, en français. Projet non officiel, sans affiliation à Discord.
+Concept indépendant et non officiel de l'interface Discord de demain. Application autonome en français, sans compte, serveur distant ni dépendance.
 
-## Aperçu
+## Nouveautés
+- Barre horizontale de serveurs et accès aux messages privés.
+- Favoris transversaux entre serveurs.
+- Recherche globale (Ctrl+K).
+- Panneau Membres / Activité et mode concentration.
+- Messages, réponses, modifications, réactions, épingles, salons et serveurs locaux.
+- Thèmes sombre, minuit et clair.
 
-L'application est entièrement autonome : HTML, CSS et JavaScript dans `index.html`. Aucun framework, serveur, compte, token ou installation nécessaire.
+## Accès
+https://darkmatraque.github.io/Discord-NEW/ (si GitHub Pages est activé)
 
-- Navigation entre serveurs, salons textuels, salons vocaux fictifs et messages privés.
-- Messages, réponses, modifications, suppressions, réactions et épingles.
-- Recherche globale (Ctrl+K), événements fictifs, profils et statuts.
-- Création locale de serveurs et salons, thèmes sombre, minuit et clair, densité personnalisable.
-- Sauvegarde des données et préférences dans localStorage. Les pièces jointes sont représentées uniquement par leurs noms.
-
-## Lancer le projet
-
-Ouvrir `index.html` dans un navigateur, ou activer GitHub Pages : Settings → Pages → Deploy from a branch → main → / (root) → Save.
-
-URL attendue après publication : https://darkmatraque.github.io/Discord-NEW/
+Ou ouvrir index.html dans un navigateur.
 
 ## Limites
-
-Ce prototype ne se connecte pas à Discord. Toutes les conversations et activités sont fictives. Aucun appel vocal réel, aucun envoi de fichiers ni synchronisation entre appareils. Aucun identifiant Discord n'est demandé.
+Les membres, activités, appels et événements sont fictifs. Aucun accès à Discord, aucune authentification, aucun envoi de fichiers réel. Les données sont enregistrées localement. La V3 réutilise le stockage de la V1, sans migration automatique des données V2. La V2 reste dans l'historique Git et ses données locales ne sont pas effacées.
